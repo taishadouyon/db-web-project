@@ -1,8 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camp Half-Blood Archivese</title>
+</head>
+
 <body>
+  <header>
+    <h1>Camp Half-Blood Archives</h1>
+    <p>Search for characters, gods, and legends</p>
+  </header>
+
   <main>
-  Hello
+    <div>
+      <h2>Search the Archive</h2>
+      <p>Enter a character</p>
+      <form id="search-form">
+        <input type="text" id="search-input" required>
+        <button type="submitt">Search</button>
+      </form>
+      <p id="search-status"></p>
+    </div>
+    <div>
+      <h2>Results</h2>
+      <div id="results-list"></div>
+    </div>
   </main>
 </body>
+
 </html>

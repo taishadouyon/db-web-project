@@ -19,4 +19,24 @@ class Character {
   }
 
   // character id
+  get characterId() {
+    return this._characterId;
+  }
+
+  set characterId(value) {
+    this.characterId = value;
+  }
+
+  // description
+  get info() {
+    return this._info;
+  }
+
+  set info(value) {
+    if (value) {
+      this._info = value;
+    } else {
+      this._info = "No description available.";
+    }
+  }
 }

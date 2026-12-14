@@ -24,7 +24,7 @@ class Character {
   }
 
   set characterId(value) {
-    this.characterId = value;
+    this._characterId = value;
   }
 
   // description

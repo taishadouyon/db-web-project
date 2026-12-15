@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
   searchForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const query = new searchQuery(searchInput.value.trim());
+    const query = new SearchQuery(searchInput.value.trim());
     searchStatus.textContent = `Searching for: ${query.searchWord}`;
   });
 });

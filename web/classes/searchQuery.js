@@ -1,4 +1,4 @@
-class searchQuery {
+class SearchQuery {
   constructor(searchWord) {
     this.searchWord = searchWord;
   }
@@ -8,6 +8,6 @@ class searchQuery {
   }
 
   set searchWord(value) {
-    this._searchWord = value;
+    this._searchWord = value.trim();
   }
 }
